@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Notification Tracker</title>
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="navigation.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <nav class="nav" id="mainNav">
+    <button class="nav__hamburger" id="hamburger">☰</button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#/dashboard" class="nav__link" data-route="/dashboard">Dashboard</a></li>
+      <li><a href="#/saved" class="nav__link" data-route="/saved">Saved</a></li>
+      <li><a href="#/digest" class="nav__link" data-route="/digest">Digest</a></li>
+      <li><a href="#/settings" class="nav__link" data-route="/settings">Settings</a></li>
+      <li><a href="#/proof" class="nav__link" data-route="/proof">Proof</a></li>
+    </ul>
+  </nav>
+
+  <main id="app"></main>
+  <div id="modal"></div>
+
+  <script src="data.js"></script>
+  <script src="router.js"></script>
+</body>
+</html>
